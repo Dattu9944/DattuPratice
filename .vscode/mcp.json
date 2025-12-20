@@ -1,0 +1,14 @@
+{
+	"servers": {
+		"playwright": {
+			"command": "npm",
+			"args": [
+				"run",
+				"mcp",
+				"--silent"
+			],
+			"type": "stdio"
+		}
+	},
+	"inputs": []
+}
